@@ -8,7 +8,6 @@ $ sudo debootstrap --variant=buildd --arch=amd64 mantic $CHROOT_BASE http://us.a
 $ sudo cp /etc/apt/sources.list $CHROOT_BASE/etc/apt
 $ sudo mount -t proc proc $CHROOT_BASE/proc
 $ sudo mount -t sysfs sysfs $CHROOT_BASE/sys
-
 ```
 
 ## Fedora
