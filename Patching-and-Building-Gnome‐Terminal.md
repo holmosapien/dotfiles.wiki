@@ -37,6 +37,7 @@ Now we can build!
 
 ## Fedora
 
+```
 # dnf install 'dnf-command(download)' fedora-packager gcc rpmdevtools
 # dnf download --source gnome-terminal
 # rpm -i gnome-terminal-3.48.1-2.fc39.src.rpm
