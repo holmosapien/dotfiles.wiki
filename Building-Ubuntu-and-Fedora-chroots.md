@@ -18,7 +18,7 @@ Since we don't have the keys to the repository yet, we'll disable gpg signing by
 ```
 $ export CHROOT_BASE="$HOME/chroot/39"
 $ sudo mkdir -p $CHROOT_BASE/etc/dnf
-$ cat > $CHROOT_BASE/etc/dnf/dnf.conf <<EOF
+$ cat << EOF | sudo tee $CHROOT_BASE/etc/dnf/dnf.conf
 [main]
 gpgcheck=False
 installonly_limit=3
