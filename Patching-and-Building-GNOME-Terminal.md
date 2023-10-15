@@ -1,4 +1,4 @@
-I like copy-on-select in my terminal, but Gnome-Terminal does not offer this as an option. I have a patch to the source code that I can apply to provide copy-on-select, but upstream is updated infrequently enough that I forget how to apply the patches every time I need to.
+I like copy-on-select in my terminal, but GNOME Terminal does not offer this as an option. I have a patch to the source code that I can apply to provide copy-on-select, but upstream is updated infrequently enough that I forget how to apply the patches every time I need to.
 
 ## Ubuntu
 
