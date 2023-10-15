@@ -12,10 +12,9 @@ Once the package files have been downloaded from the Ubuntu website, install the
 Now we can start patching.
 
 ```
-# xz -cd gnome-terminal_3.49.92-2ubuntu1.debian.tar.xz | tar xvf -
 # bzip2 -cd gnome-terminal_3.49.92.orig.tar.bz2 | tar xvf -
-# cp -r debian gnome-terminal-3.49.92
 # cd gnome-terminal-3.49.92/
+# xz -cd ../gnome-terminal_3.49.92-2ubuntu1.debian.tar.xz | tar xvf -
 # export QUILT_PATCHES=debian/patches
 # quilt push -a
 # quilt new gnome-terminal-clipboard.patch
