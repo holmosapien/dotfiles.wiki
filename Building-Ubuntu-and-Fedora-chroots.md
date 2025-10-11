@@ -27,19 +27,15 @@ skip_if_unavailable=True
 EOF
 $ sudo chown -r root:root $CHROOT_BASE
 ```
-Now we can initialize the base system:
+Now we can initialize the base system.
 
 ```
-$ sudo dnf install \
+$ sudo dnf5 install \
     --installroot=$CHROOT_BASE \
-    --releasever=39 \
-    --setopt=install_weak_deps=False \
-    --setopt=keepcache=True \
+    --releasever=43 \
     --assumeyes \
-    --nodocs \
-    systemd dnf glibc-langpack-en passwd rtkit policycoreutils \
-    NetworkManager audit firewalld selinux-policy-targeted kbd zchunk sudo \
-    vim-minimal systemd-udev rootfiles less iputils deltarpm sqlite lz4
+    --use-host-config \
+    system-release dnf5
 ```
 
 Now we can restore the correct `dnf.conf`:
